@@ -1,0 +1,11 @@
+<app-en-tete />
+<main>
+  <router-outlet />
+</main>
+@defer(on viewport){
+  <app-pied-page />
+} @placeholder{
+  <p class="defer-info">Chargement du pied de page…</p>
+} @loading(after 100ms; minimum 300ms){
+  <p class="defer-info">Chargement…</p>
+}
