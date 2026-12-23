@@ -2,7 +2,7 @@
 
 > **Mini-projet Angular 22** — Évaluation pratique  
 > **Module** : Développement côté client · Framework côté client  
-> **Public** : Étudiants de 2e année DSI (ISET Radès)  
+> **Public** : Étudiants de L2 DSI (ISET Radès)  
 > **Année universitaire** : 2026 – 2027  
 > **Auteur** : Bayar Mohamed Omar <br>
 > **Dépôt** : [URL de ton dépôt Git]
