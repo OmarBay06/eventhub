@@ -5,7 +5,7 @@
 > **Public** : Étudiants de L2 DSI (ISET Radès)  
 > **Année universitaire** : 2026 – 2027  
 > **Auteur** : Bayar Mohamed Omar <br>
-> **Dépôt** : [URL de ton dépôt Git]
+> **Dépôt** : [[URL de ton dépôt Git]](https://github.com/OmarBay06/eventhub.git)
 
 ---
 
